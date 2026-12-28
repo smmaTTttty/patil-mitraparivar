@@ -1,0 +1,6 @@
+{
+  "name": "FLYING STUDENT: TEACHER HUNT",
+  "description": "A 3D open-world multiplayer school escape game where a flying student uses superpowers to dodge hilarious teachers, rescue classmates, and escape campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
